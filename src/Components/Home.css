@@ -1,0 +1,16 @@
+.home{
+    height: 80vh;
+    background: url("/Travel/src/assets/img1.jpeg");
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+}
+
+.home button{
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: orangered;
+    border: none;
+    cursor: pointer;
+}

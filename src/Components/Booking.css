@@ -1,0 +1,17 @@
+.booking{
+    text-align: center;
+    padding: 50px;
+}
+
+.booking input{
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.booking button{
+    padding: 10px;
+    background: orangered;
+    color: white;
+    border: none;
+}
